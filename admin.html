@@ -1651,7 +1651,7 @@
                 if (error) throw error;
                 
                 showSuccess('המין עודכן בהצלחה');
-                await loadReports();
+                await loadReports(currentFilters, 1);
                 document.getElementById('closeModal').click();
             } catch (error) {
                 console.error('Error updating species:', error);
@@ -1683,7 +1683,7 @@
                 if (error) throw error;
                 
                 showSuccess('הדיווח עודכן בהצלחה');
-                await loadReports();
+                await loadReports(currentFilters, 1);
                 document.getElementById('closeModal').click();
             } catch (error) {
                 console.error('Error validating report:', error);
@@ -1809,7 +1809,7 @@
                 if (error) throw error;
                 
                 showSuccess('הדיווח עודכן בהצלחה');
-                await loadReports();
+                await loadReports(currentFilters, 1);
                 document.getElementById('closeModal').click();
             } catch (error) {
                 console.error('Error saving report edit:', error);
